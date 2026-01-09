@@ -1,0 +1,11 @@
+com.axplugin-lifecycle-runtime-2.3.1-0 /Users/emersonsampaio/.gradle/caches/transforms-3/23d323881420272fa2ba1d031b3d9db6/transformed/lifecycle-runtime-2.3.1/res
+com.axplugin-core-ktx-1.12.0-1 /Users/emersonsampaio/.gradle/caches/transforms-3/2acbe4481b7fc8c5f50b265534157997/transformed/core-ktx-1.12.0/res
+com.axplugin-annotation-experimental-1.3.0-2 /Users/emersonsampaio/.gradle/caches/transforms-3/5d7b28e2c337942c251313b95151289f/transformed/annotation-experimental-1.3.0/res
+com.axplugin-core-1.12.0-3 /Users/emersonsampaio/.gradle/caches/transforms-3/db3f6b8020888a7f113f2982cc217484/transformed/core-1.12.0/res
+com.axplugin-pngs-4 /Users/emersonsampaio/Documents/plugin/axplugin/build/generated/res/pngs/release
+com.axplugin-resValues-5 /Users/emersonsampaio/Documents/plugin/axplugin/build/generated/res/resValues/release
+com.axplugin-mergeReleaseResources-6 /Users/emersonsampaio/Documents/plugin/axplugin/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.axplugin-mergeReleaseResources-7 /Users/emersonsampaio/Documents/plugin/axplugin/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.axplugin-merged_res-8 /Users/emersonsampaio/Documents/plugin/axplugin/build/intermediates/merged_res/release
+com.axplugin-main-9 /Users/emersonsampaio/Documents/plugin/axplugin/src/main/res
+com.axplugin-release-10 /Users/emersonsampaio/Documents/plugin/axplugin/src/release/res
